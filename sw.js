@@ -1,7 +1,6 @@
-const CACHE_NAME = 'reminder-pwa-v1.43';
+const CACHE_NAME = 'reminder-pwa-v1.44';
 const ASSETS_TO_CACHE = [
   './',
-  './index.html',
   './manifest.json',
   'https://cdn.tailwindcss.com',
   'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js',
